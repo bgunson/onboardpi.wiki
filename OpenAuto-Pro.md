@@ -13,8 +13,9 @@ First, disable OBD connection in `/home/pi/.openauto/config/openauto_system.ini`
 ObdDeviceType=0
 ```
 
-OnBoardPi will control the serial connection and  automatically read the OBD pid and gauge configuration file and know which commands to inject.
+OnBoardPi will control the serial connection and  automatically read the OBD pid and gauge configuration file and know which commands to inject. Now just go to settings in OnBoardPi and find 'OpenAuto Pro' and enable it. You should see a status icon appear on the OAP toolbar promptly.
 
+![188324567-04117053-fc58-4870-aac9-db1e2b11b282](https://user-images.githubusercontent.com/47361247/217398784-6f92d304-56b2-488d-b110-6b77fa7ea9d8.png)
 
 ## OnBoardPi External Application 
 To create an icon for OnBoardPi in the 'Applications' menu of OAP, add the following to `/home/pi/.openauto/config/openauto_applications.ini`:
