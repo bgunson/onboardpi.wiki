@@ -15,6 +15,20 @@ docker compose up -d
 ```
 > Docker Compose should be included with the Docker CLI, howerver if you have an older version of Docker you can install it specifically using `python3 -m pip install docker-compose` and run OnBoardPi using `docker-comopse` with a hyphen.
 
+## Troubleshooting
+Check if the containers are running properly. In a terminal on the Pi, cd to the directory where you installed with docker compose and run:
+
+`docker compose ps`
+
+You should see some output like:
+```
+NAME                COMMAND                  SERVICE            STATUS              PORTS
+onboardpi-db-1      "docker-entrypoint.s…"  db                  running            5432/tcp
+onboardpi-obd-1    "python3 server.py"      obd                running            0.0.0.0:60000->60000/tcp
+onboardpi-web-1    "docker-entrypoint.s…"  web                running            0.0.0.0:80->8080/tcp
+```
+The web GUI is served by the web container so if it is not running, that could be the reason you are not able to access it. Note my instance is mapping the Pi's port 80 to the containers 8080 so you should be able to get to the web app by opening a browser tab and entering http://localhost - tls is not used so make sure you do not enter 'https'. From TeamViewer/VNC/RDP/or similar you should also use localhost or 127.0.0.1. 
+
 ## OBD Adapter not connecting?
 
 To give the OBD-server container access to the serial port the compose file maps the Pi's `/dev` directory to the container's. Serial ports can only be accessed by root users so we need to grant the container access to the OBD adapter's serial port. You can read [this post](https://www.losant.com/blog/how-to-access-serial-devices-in-docker) for more info, but in short:
