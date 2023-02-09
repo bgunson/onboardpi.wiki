@@ -1,18 +1,19 @@
 ## Install with Docker!
 
+- Docker - see [optional post-install steps](https://docs.docker.com/engine/install/linux-postinstall/) to manage Docker as a non-root user if desired.
 ```
 curl -sSL https://get.docker.com | sh
-pip install docker-compose
 ```
 
-Ideally  you should use python3/pip3 for docker-compose so if your default python version is <=2 then use `python3 -m pip install docker-compose`
+[Link to Docker images](https://hub.docker.com/u/bgunson)
 
-Then, in a directory of your choice (I just use `/home/pi` for wasy access):
+Then, in a directory of your choice:
 ```
 mkdir onboardpi && cd onboardpi
 curl https://raw.githubusercontent.com/bgunson/onboardpi/main/docker-compose.yml > docker-compose.yml
-docker-compose up -d
+docker compose up -d
 ```
+> Docker Compose should be included with the Docker CLI, howerver if you have an older version of Docker you can install it specifically using `python3 -m pip install docker-compose` and run OnBoardPi using `docker-comopse` with a hyphen.
 
 ## OBD Adapter not connecting?
 
