@@ -28,7 +28,7 @@ Arguments=--app=http://localhost --start-maximized
 Autostart=false
 ```
 
-You can download https://github.com/bgunson/onboardpi/blob/main/web/client/src/assets/touch-icon.png?raw=true to use as the icon file.
+You can download [this icon](https://github.com/bgunson/onboardpi/blob/main/web/client/src/assets/touch-icon.png?raw=true) to use as the icon file.
 
 And increment the number of applications:
 ```
