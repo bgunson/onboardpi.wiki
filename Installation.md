@@ -17,8 +17,11 @@ docker compose up -d
 
 If port 80 is taken on your Pi or you wish to use a different one, edit `docker-compose.yml` on line 16:
 ```
-ports: 
-      - 4000:8080 # uses Pi's port 4000 for the web GUI 
+ web:
+    image: bgunson/onboardpi-web:latest
+    restart: always
+    ports: 
+      - 4000:8080 # uses Pi's port 4000 for the web GUI, replace left side of mapping with desired port 
 ```
 
 ## Troubleshooting
