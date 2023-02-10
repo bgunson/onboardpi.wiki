@@ -15,6 +15,12 @@ docker compose up -d
 ```
 > Docker Compose should be included with the Docker CLI, howerver if you have an older version of Docker you can install it specifically using `python3 -m pip install docker-compose` and run OnBoardPi using `docker-comopse` with a hyphen.
 
+If port 80 is taken on your Pi or you wish to use a different one, edit `docker-compose.yml` on line 16:
+```
+ports: 
+      - 4000:8080 # uses Pi's port 4000 for the web GUI 
+```
+
 ## Troubleshooting
 Check if the containers are running properly. In a terminal on the Pi, cd to the directory where you installed with docker compose and run:
 
