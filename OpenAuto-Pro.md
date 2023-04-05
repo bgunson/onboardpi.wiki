@@ -1,3 +1,6 @@
+#Pre-install
+Please see [this issue](https://github.com/bgunson/onboardpi/issues/37) as OAP 16 comes with an incompatible package and must be updated before installing with docker. 
+
 # Configuration
 To integrate OnBoardPi with OpenAuto Pro a few things need to be configured on the Pi, namely in the `/home/pi/.openauto/config` directory.
 
