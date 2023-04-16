@@ -1,4 +1,4 @@
-#Pre-install
+>Pre-install
 Please see [this issue](https://github.com/bgunson/onboardpi/issues/37) as OAP 16 comes with an incompatible package and must be updated before installing with docker. 
 
 # Configuration
